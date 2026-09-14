@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Fruit Crunch: Drop & Merge</title>
+    <meta name="description" content="Privacy Policy for Fruit Crunch: Drop & Merge mobile application.">
+    <meta name="robots" content="index, follow">
+    <style>
+        :root {
+            --primary-color: #2e7d32;
+            --primary-dark: #1b5e20;
+            --accent-color: #ff8f00;
+            --text-color: #212121;
+            --text-secondary: #555555;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --border-color: #e0e0e0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            padding: 0;
+            margin: 0;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary-color));
+            color: #ffffff;
+            padding: 2.5rem 1.5rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        .meta-bar {
+            background-color: #ffffff;
+            border-bottom: 1px solid var(--border-color);
+            padding: 0.75rem 1.5rem;
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+            text-align: center;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            border: 1px solid var(--border-color);
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            color: var(--primary-dark);
+            font-size: 1.4rem;
+            margin-top: 1.8rem;
+            margin-bottom: 0.8rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 2px solid #e8f5e9;
+        }
+
+        h2:first-of-type {
+            margin-top: 0;
+        }
+
+        h3 {
+            color: var(--text-color);
+            font-size: 1.1rem;
+            margin-top: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-secondary);
+        }
+
+        ul {
+            margin-bottom: 1rem;
+            padding-left: 1.5rem;
+            color: var(--text-secondary);
+        }
+
+        li {
+            margin-bottom: 0.4rem;
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .highlight-box {
+            background-color: #e8f5e9;
+            border-left: 4px solid var(--primary-color);
+            padding: 1rem 1.2rem;
+            margin: 1.2rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .highlight-box p {
+            margin-bottom: 0;
+            color: var(--primary-dark);
+            font-weight: 500;
+        }
+
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+            font-size: 0.95rem;
+        }
+
+        .info-table th,
+        .info-table td {
+            padding: 0.75rem 1rem;
+            text-align: left;
+            border: 1px solid var(--border-color);
+        }
+
+        .info-table th {
+            background-color: #f1f8e9;
+            color: var(--primary-dark);
+            font-weight: 600;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1.5rem;
+            color: var(--text-secondary);
+            font-size: 0.875rem;
+            border-top: 1px solid var(--border-color);
+            background-color: #ffffff;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+            .container {
+                margin: 1rem auto;
+                padding: 0 1rem;
+            }
+
+            .card {
+                padding: 1.25rem;
+            }
+
+            .info-table th,
+            .info-table td {
+                padding: 0.5rem;
+                font-size: 0.85rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Privacy Policy</h1>
+        <p>Fruit Crunch: Drop & Merge</p>
+    </header>
+
+    <div class="meta-bar">
+        <strong>Effective Date:</strong> September 14, 2026 &nbsp;|&nbsp;
+        <strong>Package Name:</strong> com.fruitcrunch.dropmerge &nbsp;|&nbsp;
+        <strong>Developer:</strong> Meet Thakkar
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <h2>1. Introduction</h2>
+            <p>Welcome to <strong>Fruit Crunch: Drop & Merge</strong> ("we", "our", or "us"). We are committed to
+                respecting your privacy and protecting the information processed through our mobile game application.
+            </p>
+            <p>This Privacy Policy explains what information is collected, how it is used, and what rights you have
+                regarding your data when you download, install, or play <strong>Fruit Crunch: Drop & Merge</strong>
+                (Package ID: <code>com.fruitcrunch.dropmerge</code>) on Android devices.</p>
+
+            <div class="highlight-box">
+                <p>Summary: Fruit Crunch: Drop & Merge does NOT require account registration or collection of personal
+                    details like your real name, email address, phone number, contacts, or precise GPS location.</p>
+            </div>
+
+            <h2>2. Information We Collect and Process</h2>
+            <p>While playing the game, certain technical and gameplay data is processed automatically or provided
+                voluntarily during gameplay:</p>
+
+            <h3>A. Gameplay & Leaderboard Data</h3>
+            <p>To enable online high-score leaderboards (global and weekly), our application uses Google Firebase Cloud
+                Firestore and Firebase Anonymous Authentication:</p>
+            <ul>
+                <li><strong>Anonymous User Identifier (UID):</strong> A randomly generated string created by Firebase
+                    Authentication to identify your device session on the leaderboard without asking for personal
+                    accounts.</li>
+                <li><strong>In-Game Display Name:</strong> The nickname you choose to enter for the leaderboard
+                    (defaults to "FruitPlayer"). Please do not use your real legal name.</li>
+                <li><strong>High Scores & Timestamps:</strong> Your game scores and the timestamp when scores are
+                    recorded.</li>
+            </ul>
+
+            <h3>B. Automatically Collected Technical Data</h3>
+            <p>Third-party service providers embedded in our app (such as Google AdMob and Firebase infrastructure)
+                automatically collect technical diagnostics and device identifiers to operate ads and sync score data:
+            </p>
+            <ul>
+                <li><strong>Device Identifiers:</strong> Google Advertising ID (AAID / GAID) and internal Firebase
+                    instance identifiers.</li>
+                <li><strong>Device Specifications:</strong> Device model, operating system version, system language,
+                    screen resolution, and network connection type.</li>
+                <li><strong>Coarse / Approximate Location:</strong> Inferred automatically from your device IP address
+                    by advertising networks to serve relevant regional ads. We do NOT access or collect precise GPS
+                    data.</li>
+                <li><strong>Ad Interaction Data:</strong> Information regarding ad impressions, clicks, viewability, and
+                    ad delivery performance.</li>
+            </ul>
+
+            <h3>C. Information We DO NOT Collect</h3>
+            <p>Our app does <strong>NOT</strong> collect, store, or request access to any of the following personal or
+                sensitive data:</p>
+            <table class="info-table">
+                <thead>
+                    <tr>
+                        <th>Data Category</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Real Name, Email Address, Phone Number</td>
+                        <td>❌ Not Collected</td>
+                    </tr>
+                    <tr>
+                        <td>Precise GPS Location Data</td>
+                        <td>❌ Not Collected</td>
+                    </tr>
+                    <tr>
+                        <td>Contacts, Photos, Files & Storage Data</td>
+                        <td>❌ Not Collected</td>
+                    </tr>
+                    <tr>
+                        <td>Camera or Microphone / Audio Access</td>
+                        <td>❌ Not Collected</td>
+                    </tr>
+                    <tr>
+                        <td>Financial & Payment Information</td>
+                        <td>❌ Not Collected (No In-App Purchases)</td>
+                    </tr>
+                    <tr>
+                        <td>Health or Biometric Data</td>
+                        <td>❌ Not Collected</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h2>3. Third-Party Services & Technologies</h2>
+            <p>Our application integrates official third-party SDKs provided by Google to support gameplay and
+                advertisement delivery. These third parties have their own privacy policies governing data collection:
+            </p>
+
+            <h3>A. Google AdMob (Advertising)</h3>
+            <p>We use Google AdMob to display banner ads, interstitial ads between gameplay sessions, and rewarded video
+                ads. AdMob uses device advertising identifiers (Google Advertising ID) and IP addresses to serve
+                personalized or contextual advertisements and prevent advertising fraud.</p>
+            <p>Learn more about how Google handles ad data: <a href="https://policies.google.com/technologies/ads"
+                    target="_blank" rel="noopener">Google AdMob & Privacy Policies</a>.</p>
+
+            <h3>B. Google Firebase Services</h3>
+            <p>We utilize the following Firebase infrastructure services:</p>
+            <ul>
+                <li><strong>Firebase Core:</strong> App initialization and platform connection.</li>
+                <li><strong>Firebase Anonymous Authentication:</strong> Assigns an anonymous unique ID so your high
+                    score can be saved without account sign-in.</li>
+                <li><strong>Cloud Firestore:</strong> Stores the global and weekly leaderboard scores associated with
+                    your anonymous ID and display name.</li>
+            </ul>
+            <p>Learn more about Firebase data security: <a href="https://firebase.google.com/support/privacy"
+                    target="_blank" rel="noopener">Google Firebase Privacy & Security</a>.</p>
+
+            <h2>4. How We Use Information</h2>
+            <p>The information collected and processed is used strictly for the following purposes:</p>
+            <ul>
+                <li><strong>Game Functionality:</strong> Saving your local and global high scores on leaderboards.</li>
+                <li><strong>Ad Serving & Measurement:</strong> Loading and displaying Banner, Interstitial, and Rewarded
+                    video advertisements.</li>
+                <li><strong>Fraud Prevention & Security:</strong> Preventing bot traffic, abuse, and cheating on the
+                    high-score boards.</li>
+                <li><strong>App Performance:</strong> Ensuring proper layout rendering and audio playback on different
+                    Android screen sizes and OS versions.</li>
+            </ul>
+
+            <h2>5. Children's Privacy (COPPA & Family Policy Compliance)</h2>
+            <p><strong>Fruit Crunch: Drop & Merge</strong> is designed to be family-friendly and accessible to players
+                of all ages. We take children's privacy seriously and comply with applicable children's privacy
+                regulations, including the U.S. Children's Online Privacy Protection Act (COPPA) and Google Play's
+                Families Policy requirements:</p>
+            <ul>
+                <li>We do NOT knowingly request or collect personal information from children under 13 (or under the
+                    applicable age of digital consent in your region).</li>
+                <li>Advertising served in the game via AdMob is configured to comply with child safety guidelines (e.g.
+                    non-interest-based contextual ads, appropriate content filtering).</li>
+                <li>Parents or guardians who believe that an anonymous score entry contains identifying information may
+                    contact us to request prompt deletion.</li>
+            </ul>
+
+            <h2>6. Data Security & Retention</h2>
+            <p>We take reasonable administrative, technical, and physical measures to safeguard leaderboard data stored
+                in Cloud Firestore. Since high scores are stored anonymously without personal contact details, the risk
+                of personal data exposure is minimized.</p>
+            <p>Leaderboard records are retained to maintain global and weekly high-score rankings. Anonymous score
+                entries may be reset or archived periodically for weekly board rotation.</p>
+
+            <h2>7. User Choices and Privacy Rights</h2>
+            <p>You have control over how your device data is processed for advertising and analytics:</p>
+            <ul>
+                <li><strong>Reset Advertising ID:</strong> On Android devices, you can reset or delete your Google
+                    Advertising ID at any time via <code>Settings &gt; Google &gt; Ads</code>.</li>
+                <li><strong>Opt-Out of Personalized Ads:</strong> You can turn off personalized advertising in your
+                    device's Android settings (<code>Opt out of Ads Personalization</code> or
+                    <code>Delete advertising ID</code>).</li>
+                <li><strong>Leaderboard Data Deletion:</strong> If you wish to have your anonymous high score and
+                    display name removed from the online leaderboards, please contact us with your in-game display name.
+                </li>
+            </ul>
+
+            <h2>8. Changes to This Privacy Policy</h2>
+            <p>We may update our Privacy Policy from time to time to reflect changes in legal requirements, game
+                features, or third-party service policies. Any updates will be published on this page with an updated
+                "Effective Date" at the top of the policy.</p>
+
+            <h2>9. Contact Us</h2>
+            <p>If you have any questions, feedback, or data privacy requests regarding <strong>Fruit Crunch: Drop &
+                    Merge</strong>, please reach out to the developer:</p>
+            <div class="highlight-box">
+                <p><strong>Developer:</strong> Meet Thakkar</p>
+                <p><strong>App:</strong> Fruit Crunch: Drop & Merge (com.fruitcrunch.dropmerge)</p>
+                <p><strong>Contact Email:</strong> <a
+                        href="mailto:meetthakkar3333@gmail.com">meetthakkar3333@gmail.com</a></p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 YM Apps. All rights reserved. | Fruit Crunch: Drop & Merge</p>
+    </footer>
+
+</body>
+
+</html>
